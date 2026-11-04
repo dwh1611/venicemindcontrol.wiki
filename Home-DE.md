@@ -5,6 +5,7 @@ Eine Chrome-Seitenleisten-Erweiterung, die ein **Bedienfeld** neben einen [Venic
 [English](Home) · **Deutsch**
 
 ## Einstieg
+- [Die Geschichte](Story-DE): wofür das Tool gut ist
 - [Erste Schritte](Getting-Started-DE): Installation und erste Schritte
 - [Funktionen](Features-DE): Tastenkürzel, Favoriten, Verlauf, Export, Spielstände, Editor
 - [Profil-Format](Profile-Format-DE): Referenz für die deklarativen JSON-Profile

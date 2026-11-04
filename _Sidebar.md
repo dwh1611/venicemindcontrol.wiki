@@ -1,5 +1,6 @@
 **[Mind Console](Home)**
 
+- [The story](Story)
 - [Getting started](Getting-Started)
 - [Features](Features)
 - [Profile format](Profile-Format)
@@ -9,6 +10,7 @@
 
 **[Deutsch](Home-DE)**
 
+- [Die Geschichte](Story-DE)
 - [Erste Schritte](Getting-Started-DE)
 - [Funktionen](Features-DE)
 - [Profil-Format](Profile-Format-DE)
