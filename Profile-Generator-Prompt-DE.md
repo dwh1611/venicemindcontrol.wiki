@@ -1,6 +1,6 @@
 # Prompt: Profil-JSON für Mind Console erzeugen
 
-English version: [Generator-Prompt](Profile-Generator-Prompt-DE)
+**Deutsch** · [English](Profile-Generator-Prompt)
 
 So geht's: Den Text zwischen den beiden Markierungen kopieren (oder im Panel unter *PROFILE* auf
 *PROMPT FÜR PROFIL-GENERATOR KOPIEREN (DE)* klicken), in einen **normalen Chat** einfügen (nicht in das Rollenspiel-Mind selbst),
@@ -8,7 +8,12 @@ unten bei „MEIN MIND“ die Angaben ausfüllen und senden. Die Antwort als `.j
 
 Hinweis: Die Mind-ID steht in der URL: `venice.ai/chat/minds/local/<MIND-ID>/<chat>`.
 
-<!-- PROMPT START -->
+---
+
+**▼ PROMPT START ▼**
+
+---
+
 Du erzeugst ein Profil als JSON für die Browser-Erweiterung "Mind Console". Die Erweiterung zeigt neben einem Venice-Chat ein Bedienpanel mit Buttons. Ein Klick fügt eine Zeile wie `[PRÄFIX · 21:40 · ART · TEIL] Text` in die Chatbox ein. Das Rollenspiel-Mind liest diese Zeilen und antwortet mit einer Statuszeile, die das Panel ausliest.
 
 # AUSGABE
@@ -192,4 +197,8 @@ Die Convention darf außer {hp} und {wp} keine geschweiften Klammern enthalten.
 - Welche Werte stehen in der Statuszeile? (Ort, Akku, Risiko, Verletzungen, Geld …):
 - Gewünschte Optik (Farben, Stil):
 - Szenarien gewünscht? (ja/nein, welche):
-<!-- PROMPT END -->
+---
+
+**▲ PROMPT END ▲**
+
+---

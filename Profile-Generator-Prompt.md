@@ -1,13 +1,18 @@
 # Prompt: generate a profile JSON for Mind Console
 
-How to use: copy the text between the two markers (or click *PROMPT FÜR PROFIL-GENERATOR KOPIEREN (EN)* in the panel under *PROFILE*),
+How to use: copy the text between the two markers (**▼ PROMPT START ▼** and **▲ PROMPT END ▲**) (or click *PROMPT FÜR PROFIL-GENERATOR KOPIEREN (EN)* in the panel under *PROFILE*),
 paste it into a **normal chat** (not into the roleplay mind itself), fill in the "MY MIND" section at the bottom and send.
 Save the answer as a `.json` file and import it in the panel.
 
 Tip: the mind ID is in the URL: `venice.ai/chat/minds/local/<MIND-ID>/<chat>`.
-German version: [Generator prompt](Profile-Generator-Prompt)
+[Deutsch](Profile-Generator-Prompt-DE) · **English**
 
-<!-- PROMPT START -->
+---
+
+**▼ PROMPT START ▼**
+
+---
+
 You generate a profile as JSON for the browser extension "Mind Console". The extension shows a control panel with buttons next to a Venice chat. One click inserts a line such as `[PREFIX · 21:40 · KIND · PART] text` into the chatbox. The roleplay mind reads these lines and answers with a status line that the panel reads back.
 
 # OUTPUT
@@ -380,4 +385,8 @@ The convention must not contain curly braces other than {hp} and {wp}.
 - Which values are in the status line? (place, battery, risk, injuries, money ...):
 - Desired look (colours, style):
 - Scenarios wanted? (yes/no, which):
-<!-- PROMPT END -->
+---
+
+**▲ PROMPT END ▲**
+
+---
