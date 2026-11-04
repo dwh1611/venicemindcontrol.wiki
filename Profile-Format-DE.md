@@ -7,7 +7,7 @@ Hochladen: Panel → *PROFILE* → *IMPORTIEREN (.json)*. Eine fertige Vorlage g
 eingebaute Profile lassen sich dort mit ⭳ als Beispiel exportieren.
 
 Wer ein Profil nicht von Hand schreiben will: *PROMPT FÜR PROFIL-GENERATOR KOPIEREN*, in einen Chat einfügen,
-das Mind beschreiben und die Antwort als `.json` speichern. Beispiele liegen in [`examples/`](examples/).
+das Mind beschreiben und die Antwort als `.json` speichern. Beispiele liegen in [`examples/`](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).
 
 ## Felder
 

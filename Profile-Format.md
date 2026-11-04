@@ -4,7 +4,7 @@
 
 A profile describes a mind as **plain data (JSON)**. It contains no code and runs none.
 Upload it: panel → *PROFILE* (profiles) → *IMPORTIEREN (.json)* (import). A ready template is available in the panel under *VORLAGE* (template),
-and built-in profiles can be exported there with ⭳ as examples. More examples are in [`examples/`](examples/).
+and built-in profiles can be exported there with ⭳ as examples. More examples are in [`examples/`](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).
 
 If you do not want to write a profile by hand: *PROMPT FÜR PROFIL-GENERATOR KOPIEREN (EN)* (copy profile generator prompt), paste it into a chat,
 describe the mind and save the answer as a `.json` file.
