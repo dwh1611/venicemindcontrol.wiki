@@ -29,6 +29,21 @@ Suchfeld, Anpinnen (★) hält Einträge oben, dazu die letzten 100 gesendeten T
 ## Spielstände
 Benannte Stände von Uhr, Queue und Verlauf pro Mind. Laden ersetzt den aktuellen Stand; der vorherige wird zuvor als Stand „⟲ vor dem Laden“ gesichert.
 
+## Relay zwischen zwei Minds
+Zwei Mind-Chats in zwei Tabs öffnen, einen Tab anklicken und ihn als **A** wählen (Button *AKTIVEN TAB NUTZEN*), dann den anderen als **B**. **A → B** kopiert die letzte Antwort von A in die Chatbox von B, **B → A** umgekehrt.
+- Die Zeile wird mit dem Profil des **empfangenden** Minds gebaut: `[PRÄFIX · HH:MM · RELAY · Absender] Antwort`. Ein Profil kann `kind` und `who` über das optionale Feld `relay` festlegen ([Profil-Format](Profile-Format-DE#relay-relay-optional)).
+- Die `⏱`-Statuszeile fällt standardmäßig weg.
+- Die Zeile wird nur **eingefügt**. Senden ist ein eigener Schalter, standardmäßig aus.
+- Dieselbe Antwort zweimal weiterzugeben braucht einen zweiten Klick, damit nichts versehentlich doppelt gesendet wird.
+
+## Auto-Forward
+Optional, im Bereich Relay. Das Panel beobachtet beide Tabs und gibt jede **neue, fertige** Antwort selbstständig weiter, **ersetzt** den Inhalt der Chatbox und sendet.
+- Richtung: A → B, B → A oder hin und her.
+- *Max. Weitergaben* (Standard 5) und *Antwort fertig nach* (Standard 4 s): Eine Antwort gilt als fertig, wenn sie so lange unverändert bleibt. Platzhalter wie „Loading“ oder „Thinking“ werden nie weitergegeben.
+- Antworten, die beim Start schon in den Chats stehen, werden nicht weitergegeben. Die erste Nachricht schickst du selbst in einem Tab.
+- Oben bleibt eine rote **STOPP**-Leiste, solange es läuft. Es stoppt außerdem von selbst bei der Höchstzahl, wenn ein Tab geschlossen oder neu zugeordnet wird und nach 3 Minuten ohne neue Antwort.
+- Das Panel muss offen bleiben, und Chrome kann Tabs im Hintergrund bremsen.
+
 ## Bedingte Buttons
 Profile können Reiter, Blöcke und Buttons abhängig von den HUD-Werten ein- und ausblenden. Siehe [Profil-Format](Profile-Format-DE#bedingungen-when).
 
