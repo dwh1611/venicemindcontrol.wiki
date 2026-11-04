@@ -6,6 +6,7 @@ Eine Chrome-Seitenleisten-Erweiterung, die ein **Bedienfeld** neben einen [Venic
 
 ## Einstieg
 - [Erste Schritte](Getting-Started-DE): Installation und erste Schritte
+- [Funktionen](Features-DE): Tastenkürzel, Favoriten, Verlauf, Export, Spielstände, Editor
 - [Profil-Format](Profile-Format-DE): Referenz für die deklarativen JSON-Profile
 - [Autorenleitfaden](Author-Guide-DE): eigenes Profil Schritt für Schritt bauen
 - [Generator-Prompt](Profile-Generator-Prompt-DE): ein Chat-Modell schreibt das Profil für dich

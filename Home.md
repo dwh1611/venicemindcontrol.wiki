@@ -6,6 +6,7 @@ A Chrome side-panel extension that puts a **control panel** next to a [Venice.ai
 
 ## Start here
 - [Getting started](Getting-Started): install and first steps
+- [Features](Features): shortcuts, favorites, history, export, saves, editor
 - [Profile format](Profile-Format): reference for the declarative JSON profiles
 - [Author guide](Author-Guide): build your own profile step by step
 - [Generator prompt](Profile-Generator-Prompt): let a chat model write a profile for you
