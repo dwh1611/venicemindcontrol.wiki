@@ -44,6 +44,13 @@ Optional, inside the relay section. The panel watches both tabs and forwards eac
 - A red **STOP** bar stays at the top while it runs. It also stops on its own at the maximum, when a tab is closed or reassigned, and after 3 minutes without a new reply.
 - Keep the panel open, and note that Chrome may slow down background tabs.
 
+## Rules in the panel (v1.2)
+Optional, declared in the profile (see [Profile format](Profile-Format#rules-in-the-panel-v12)):
+- **Dice and random tables:** `roll` with modifier and target, weighted tables, a roll log and a seed for repeatable rolls.
+- **Scheduled events:** `at`/`in`/`daily` events are queued when the game clock passes them. They are never sent automatically.
+- **Game state:** number and list variables changed by actions, with limits. A state line is appended to messages (can be switched off). Shown in the HUD, saves and export.
+- **Buttons from lists:** `itemsFrom` builds buttons from a variable or a list in the status line.
+
 ## Conditional buttons
 Profiles can show tabs, blocks and buttons depending on the HUD values. See [Profile format](Profile-Format#conditions-when).
 
@@ -53,3 +60,6 @@ In **PROFILES** use **NEW PROFILE (EDITOR)**, **EDIT** for your own profiles or 
 - **PREVIEW** shows the draft in the panel without saving anything.
 - **SAVE** stores it as a custom profile.
 - A copy of a built-in profile matches no mind yet: set `mindIds` or `titleMatch`, or assign it to a mind in the panel.
+
+## Example profiles
+Ready-made profiles to copy: minimal, houseguest, survival, netrunner, two minds (relay) and an adventure that uses all v1.2 rules. See the [examples folder](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).

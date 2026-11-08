@@ -44,6 +44,13 @@ Optional, im Bereich Relay. Das Panel beobachtet beide Tabs und gibt jede **neue
 - Oben bleibt eine rote **STOPP**-Leiste, solange es läuft. Es stoppt außerdem von selbst bei der Höchstzahl, wenn ein Tab geschlossen oder neu zugeordnet wird und nach 3 Minuten ohne neue Antwort.
 - Das Panel muss offen bleiben, und Chrome kann Tabs im Hintergrund bremsen.
 
+## Regeln im Panel (v1.2)
+Optional, im Profil deklariert (siehe [Profil-Format](Profile-Format-DE#regeln-im-panel-v12)):
+- **Würfel und Zufallstabellen:** `roll` mit Modifikator und Zielwert, gewichtete Tabellen, Wurfliste und Seed für wiederholbare Würfe.
+- **Geplante Ereignisse:** `at`/`in`/`daily` werden eingereiht, wenn die Spielzeit sie passiert. Sie werden nie automatisch gesendet.
+- **Spielzustand:** Zahl- und Listenvariablen, von Aktionen geändert, mit Grenzen. Eine Zustandszeile wird an Nachrichten angehängt (abschaltbar). Sichtbar in HUD, Spielständen und Export.
+- **Buttons aus Listen:** `itemsFrom` baut Buttons aus einer Variable oder einer Liste der Statuszeile.
+
 ## Bedingte Buttons
 Profile können Reiter, Blöcke und Buttons abhängig von den HUD-Werten ein- und ausblenden. Siehe [Profil-Format](Profile-Format-DE#bedingungen-when).
 
@@ -53,3 +60,6 @@ Unter **PROFILE** gibt es **NEUES PROFIL (EDITOR)**, **BEARB.** für eigene und 
 - **VORSCHAU** zeigt den Entwurf im Panel, ohne etwas zu speichern.
 - **SPEICHERN** legt ihn als eigenes Profil ab.
 - Eine Kopie eines eingebauten Profils passt noch zu keinem Mind: `mindIds` oder `titleMatch` setzen oder sie im Panel einem Mind zuordnen.
+
+## Beispielprofile
+Fertige Profile zum Kopieren: minimal, houseguest, survival, netrunner, zwei Minds (Relay) und ein Abenteuer mit allen v1.2-Regeln. Siehe den [Ordner examples](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).
