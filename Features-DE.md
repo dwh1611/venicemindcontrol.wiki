@@ -51,6 +51,29 @@ Optional, im Profil deklariert (siehe [Profil-Format](Profile-Format-DE#regeln-i
 - **Spielzustand:** Zahl- und Listenvariablen, von Aktionen geändert, mit Grenzen. Eine Zustandszeile wird an Nachrichten angehängt (abschaltbar). Sichtbar in HUD, Spielständen und Export.
 - **Buttons aus Listen:** `itemsFrom` baut Buttons aus einer Variable oder einer Liste der Statuszeile.
 
+## Vollbild-Konsole (v1.2)
+**FULL PAGE** im Panel öffnet dieselbe Konsole in einem eigenen Browser-Tab. So arbeitest du in einem anderen Tab, während das Mind im Hintergrund läuft.
+- Eine Tab-Auswahl bestimmt, welchen Mind-Tab die Konsole steuert.
+- Ein mitlaufender, formatierter Chat zeigt die Antworten des Minds (Event-Zeilen als Chips, Statuszeile als Leiste). Das Layout wechselt zwischen Chat rechts und Chat unten; Schriftgröße und Trennerposition werden gemerkt.
+- Eine Nachrichtenbox unter dem Chat sendet Text direkt an das Mind.
+
+## Antworten vorlesen (v1.3)
+Optionaler Abschnitt *ANTWORTEN VORLESEN*, standardmäßig aus. Neue, fertige Antworten werden mit den Stimmen deines Browsers gesprochen.
+- Ein Profil kann jedem Mind und jeder Figur (`Name:`-Zeilen) eine eigene Stimme, Geschwindigkeit und Tonhöhe geben ([Profil-Format](Profile-Format-DE#sprachausgabe-speech-optional)). Beim Relay werden beide Minds beobachtet.
+- Angeboten werden nur lokale Stimmen, außer du erlaubst Online-Stimmen; diese senden den Text an den Stimmen-Anbieter (siehe [Datenschutz](Privacy-DE)).
+- Beim Einschalten werden vorhandene Antworten nicht gelesen. Statuszeilen, Links und Markdown-Zeichen werden übersprungen.
+
+## Oberflächen-Zoom (v1.3)
+**A−** und **A+** oben skalieren die ganze Konsole von 70 % bis 180 % in 10-%-Schritten; der Prozent-Button setzt auf 100 % zurück. Die Größe wird gemerkt und gilt im Seitenpanel und auf der Vollbild-Seite.
+
+## Profil-Assistent (v1.3)
+**PROFILE → PROFIL-ASSISTENT** lässt das Mind das Profil schreiben:
+1. Das Mind im Formular beschreiben (Name, Sprachen, Worum es geht, Aktionen, Ereignisse, Statuswerte, Optik).
+2. **AN MIND SENDEN** schreibt den Generator-Auftrag in den Chat des aktiven Venice-Tabs und sendet ihn. Am besten in einem neuen, leeren Chat. Die Mind-ID wird aus der Tab-Adresse gelesen.
+3. Das Panel wartet, bis die Antwort des Minds fertig ist, nimmt das JSON heraus und öffnet den **Editor** mit einem Hinweis: prüfen, **VORSCHAU**, **SPEICHERN**. Bei Fehlern im JSON zeigt der Editor sie an.
+4. Fehlt die Mind-ID oder steht nur der Platzhalter da, wird sie automatisch in `mindIds` ergänzt, auch wenn du JSON selbst in den Editor einfügst.
+**EDITOR JETZT ÖFFNEN** überspringt das Warten und gibt einen leeren Editor zum Einfügen.
+
 ## Bedingte Buttons
 Profile können Reiter, Blöcke und Buttons abhängig von den HUD-Werten ein- und ausblenden. Siehe [Profil-Format](Profile-Format-DE#bedingungen-when).
 

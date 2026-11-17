@@ -17,4 +17,6 @@ Andere Erweiterungen, die dieselbe Seite bearbeiten (z. B. ältere Einzel-Erweit
 - Oben im Panel die Oberflächensprache (Englisch oder Deutsch) wählen.
 
 ## Eigenes Profil
+Am einfachsten: **PROFILE → PROFIL-ASSISTENT** lässt das Mind es für dich schreiben (siehe [Funktionen](Features-DE#profil-assistent-v13)).
+
 Profile sind reines JSON und führen nie Code aus. Siehe [Profil-Format](Profile-Format-DE) und [Autorenleitfaden](Author-Guide-DE) oder den [Generator-Prompt](Profile-Generator-Prompt-DE).

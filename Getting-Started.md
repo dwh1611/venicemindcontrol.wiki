@@ -17,4 +17,6 @@ Switch off other extensions that edit the same page (for example older single-mi
 - Pick the interface language (English or German) at the top of the panel.
 
 ## Your own profile
+Easiest: **PROFILES → PROFILE ASSISTANT** lets the Mind write it for you (see [Features](Features#profile-assistant-v13)).
+
 Profiles are plain JSON and never run code. See the [Profile format](Profile-Format) and the [Author guide](Author-Guide), or use the [Generator prompt](Profile-Generator-Prompt).

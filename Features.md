@@ -51,6 +51,29 @@ Optional, declared in the profile (see [Profile format](Profile-Format#rules-in-
 - **Game state:** number and list variables changed by actions, with limits. A state line is appended to messages (can be switched off). Shown in the HUD, saves and export.
 - **Buttons from lists:** `itemsFrom` builds buttons from a variable or a list in the status line.
 
+## Full-page console (v1.2)
+**FULL PAGE** in the panel opens the same console in its own browser tab, so you can work in another tab while the Mind runs in the background.
+- A tab picker chooses which Mind tab the console controls.
+- A live, formatted chat mirror shows the Mind's replies (event lines as chips, status line as a bar). The layout switches between chat on the right and chat below; text size and the splitter position are remembered.
+- A message box under the chat sends text straight to the Mind.
+
+## Read replies aloud (v1.3)
+Optional section *READ REPLIES ALOUD*, off by default. New, finished replies are spoken with your browser's voices.
+- A profile can give each Mind, and each character (`Name:` lines), its own voice, speed and pitch ([Profile format](Profile-Format#speech-speech-optional)). With a relay both Minds are watched.
+- Only local voices are offered unless you allow online voices; those send the text to the voice provider (see [Privacy](Privacy)).
+- Existing replies are not read when you switch it on. Status lines, links and Markdown marks are skipped.
+
+## Interface zoom (v1.3)
+**A−** and **A+** at the top scale the whole console from 70 % to 180 % in 10 % steps; the percentage button resets to 100 %. The size is remembered and applies to the side panel and the full page.
+
+## Profile assistant (v1.3)
+**PROFILES → PROFILE ASSISTANT** lets the Mind write the profile for you:
+1. Describe the Mind in the form (name, languages, what it is about, actions, events, status values, look).
+2. **SEND TO MIND** writes the generator task into the chat of the active Venice tab and sends it. Works best in a new, empty chat. The Mind ID is read from the tab address.
+3. The panel waits until the Mind's reply is finished, takes the JSON out of it and opens the **editor** with a note: check it, **PREVIEW**, **SAVE**. If the JSON has errors, they are shown in the editor.
+4. If the Mind left out the Mind ID or kept the placeholder, it is added to `mindIds` automatically, also when you paste JSON into the editor yourself.
+**OPEN EDITOR NOW** skips the waiting and gives an empty editor to paste into.
+
 ## Conditional buttons
 Profiles can show tabs, blocks and buttons depending on the HUD values. See [Profile format](Profile-Format#conditions-when).
 
