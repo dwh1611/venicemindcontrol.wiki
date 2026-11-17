@@ -74,6 +74,18 @@ Optional section *READ REPLIES ALOUD*, off by default. New, finished replies are
 4. If the Mind left out the Mind ID or kept the placeholder, it is added to `mindIds` automatically, also when you paste JSON into the editor yourself.
 **OPEN EDITOR NOW** skips the waiting and gives an empty editor to paste into.
 
+## World features (v1.4)
+Optional, declared in the profile (see [Profile format](Profile-Format#world-v13)). The example `mansion.profile.json` shows them together.
+- **Places and travel:** a *Go to* block offers only the neighbouring places. Travel time moves the clock and fires scheduled events. A place can have its own colour theme (panel and chat page) and an optional ambient sound and picture, **off by default** with a mute button and volume slider.
+- **Choices:** numbered, lettered or bulleted options at the end of a reply become quick-reply buttons. Nothing is shown if there are no options.
+- **State check:** when the Mind's status line disagrees with the panel (numbers, lists, place) a warning appears with **SEND CORRECTION**, which only queues a line.
+- **Suggested changes:** patterns in the reply (for example "you lose 3 HP") become suggestions you apply with one click. Nothing is applied silently.
+- **Quests:** open, active, done, failed. Actions set them, and they drive conditions, buttons and scheduled events.
+- **Change log and undo:** every change an action makes is logged and can be undone one by one. Removing a queued line or *CLEAR* reverts its changes.
+- **Reroll:** repeats the last action with a new roll and replaces its effects and its queued line.
+- **Undo send:** restores queue, clock, history and state to just before the last send. Text that was already sent stays in the Venice chat; a correction line can be inserted.
+- **Branch:** on a save, loads it and continues under a new name. The original stays untouched.
+
 ## Conditional buttons
 Profiles can show tabs, blocks and buttons depending on the HUD values. See [Profile format](Profile-Format#conditions-when).
 
@@ -85,4 +97,4 @@ In **PROFILES** use **NEW PROFILE (EDITOR)**, **EDIT** for your own profiles or 
 - A copy of a built-in profile matches no mind yet: set `mindIds` or `titleMatch`, or assign it to a mind in the panel.
 
 ## Example profiles
-Ready-made profiles to copy: minimal, houseguest, survival, netrunner, two minds (relay) and an adventure that uses all v1.2 rules. See the [examples folder](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).
+Ready-made profiles to copy: minimal, houseguest, survival, netrunner, two minds (relay) an adventure that uses all v1.2 rules and a haunted house with the v1.4 world features. See the [examples folder](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).

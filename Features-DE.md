@@ -74,6 +74,18 @@ Optionaler Abschnitt *ANTWORTEN VORLESEN*, standardmäßig aus. Neue, fertige An
 4. Fehlt die Mind-ID oder steht nur der Platzhalter da, wird sie automatisch in `mindIds` ergänzt, auch wenn du JSON selbst in den Editor einfügst.
 **EDITOR JETZT ÖFFNEN** überspringt das Warten und gibt einen leeren Editor zum Einfügen.
 
+## Welt-Funktionen (v1.4)
+Optional, im Profil festgelegt (siehe [Profil-Format](Profile-Format-DE#welt-v13)). Das Beispiel `mansion.profile.json` zeigt sie zusammen.
+- **Orte und Reisen:** Ein *Gehe zu*-Block bietet nur die Nachbarorte an. Die Reisezeit stellt die Uhr und löst geplante Ereignisse aus. Ein Ort kann ein eigenes Farbschema (Panel und Chat-Seite) haben und optional Ambiente-Ton und -Bild, **standardmäßig aus**, mit Stumm-Taste und Lautstärkeregler.
+- **Auswahl:** Nummerierte, gebuchstabte oder aufgezählte Optionen am Ende einer Antwort werden zu Schnellantwort-Buttons. Ohne Optionen wird nichts gezeigt.
+- **Zustands-Check:** Weicht die Statuszeile des Minds vom Panel ab (Zahlen, Listen, Ort), erscheint eine Warnung mit **KORREKTUR SENDEN**, die nur eine Zeile einreiht.
+- **Vorgeschlagene Änderungen:** Muster in der Antwort (zum Beispiel „du verlierst 3 LP“) werden zu Vorschlägen, die du mit einem Klick übernimmst. Nichts wird still angewendet.
+- **Quests:** offen, aktiv, erledigt, gescheitert. Aktionen setzen sie, und sie steuern Bedingungen, Buttons und geplante Ereignisse.
+- **Änderungslog und Rückgängig:** Jede Änderung einer Aktion wird protokolliert und lässt sich einzeln zurücknehmen. Eine eingereihte Zeile zu entfernen oder *LEEREN* nimmt ihre Änderungen zurück.
+- **Neu würfeln:** Wiederholt die letzte Aktion mit neuem Wurf und ersetzt ihre Wirkungen und ihre eingereihte Zeile.
+- **Senden zurück:** Setzt Warteschlange, Uhr, Verlauf und Zustand auf den Stand direkt vor dem letzten Senden zurück. Bereits gesendeter Text bleibt im Venice-Chat; eine Korrekturzeile lässt sich einfügen.
+- **Zweig:** An einem Spielstand lädt er ihn und spielt unter neuem Namen weiter. Das Original bleibt unberührt.
+
 ## Bedingte Buttons
 Profile können Reiter, Blöcke und Buttons abhängig von den HUD-Werten ein- und ausblenden. Siehe [Profil-Format](Profile-Format-DE#bedingungen-when).
 
@@ -85,4 +97,4 @@ Unter **PROFILE** gibt es **NEUES PROFIL (EDITOR)**, **BEARB.** für eigene und 
 - Eine Kopie eines eingebauten Profils passt noch zu keinem Mind: `mindIds` oder `titleMatch` setzen oder sie im Panel einem Mind zuordnen.
 
 ## Beispielprofile
-Fertige Profile zum Kopieren: minimal, houseguest, survival, netrunner, zwei Minds (Relay) und ein Abenteuer mit allen v1.2-Regeln. Siehe den [Ordner examples](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).
+Fertige Profile zum Kopieren: minimal, houseguest, survival, netrunner, zwei Minds (Relay) ein Abenteuer mit allen v1.2-Regeln und ein Spukhaus mit den Welt-Funktionen aus v1.4. Siehe den [Ordner examples](https://github.com/dwh1611/venicemindcontrol/tree/main/examples).
